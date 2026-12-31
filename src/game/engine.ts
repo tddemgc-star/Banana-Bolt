@@ -57,8 +57,8 @@ type Floater = {
   color: string;
 };
 
-const GRAVITY = 2800;
-const JUMP_V = -990;
+const GRAVITY = 2600;
+const JUMP_V = -1050;
 const SLIDE_TIME = 0.56;
 const COYOTE = 0.11;
 const BUFFER = 0.13;
