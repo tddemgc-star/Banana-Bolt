@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "@fontsource/baloo-2/latin-700.css";
+@import "@fontsource/baloo-2/latin-800.css";
+@import "@fontsource/outfit/latin-500.css";
+@import "@fontsource/outfit/latin-600.css";
+@import "@fontsource/outfit/latin-700.css";
+
+@theme {
+  --font-sans: "Outfit", "Liberation Sans", sans-serif;
+  --font-display: "Baloo 2", "Outfit", sans-serif;
+  --color-bg: #10261a;
+  --color-surface: #173524;
+  --color-fg: #f6f1e3;
+  --color-muted: #b7cbb0;
+  --color-banana: #f0c14b;
+  --color-banana-deep: #8a6210;
+  --color-ink: #10261a;
+  --radius: 1.25rem;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    overflow: hidden;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid var(--color-banana);
+    outline-offset: 3px;
+  }
+}
+
+@keyframes ticket-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ticket {
+  animation: ticket-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 0.7rem 0 rgb(8 20 14 / 35%);
+}
+
+.combo-pop {
+  animation: pop-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.chunky {
+  box-shadow: 0 0.3rem 0 var(--color-banana-deep);
+}
+
+.chunky:active {
+  transform: translateY(0.18rem);
+  box-shadow: 0 0.12rem 0 var(--color-banana-deep);
+}
+
+.hud-ink {
+  text-shadow: 0 2px 0 rgb(8 20 14 / 55%);
+}
+
+.touch-bar {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticket,
+  .combo-pop {
+    animation: none;
+  }
+}

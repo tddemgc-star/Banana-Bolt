@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Banana Bolt">
+  <rect width="32" height="32" rx="7" fill="#10261A"/>
+  <path d="M7.5 11.5c6.2-6.2 13.2-2.2 12.2 8.2" fill="none" stroke="#F0C14B" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M8 9.2c2.2-2.8 4.6-2.2 5.4-.2" fill="none" stroke="#1F6B3A" stroke-width="2.2" stroke-linecap="round"/>
+  <path fill="#F6F1E3" d="M20.2 12.4 15.2 18h3.4l-1.8 6.6 6.6-8.2h-3.6z"/>
+</svg>
